@@ -18,3 +18,7 @@ Chapter: Logical Operators
 ## Session 4 — Dec 16, 2026
 Chapter: Variables
 - Variables: They're containers used by coders to store information. Their values don't change unless I change them myself, and their data types cannot change
+
+## Session 5 — Dec 17, 2026
+Project: Black Hole Clicker (first SwiftUI app)
+- Black Hole Clicker: interactive tap gestures, animated growth, score tracking, milestone messages, and reset functionality
