@@ -22,3 +22,7 @@ Chapter: Variables
 ## Session 5 — Dec 17, 2026
 Project: Black Hole Clicker (first SwiftUI app)
 - Black Hole Clicker: interactive tap gestures, animated growth, score tracking, milestone messages, and reset functionality
+
+## Session 6 — Dec 20, 2026
+Chapter: Types
+- Types: They're blueprints that define properties and methods. From these blueprints, instances are created, which represent actual values of their respective types.
