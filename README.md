@@ -25,4 +25,9 @@ Project: Black Hole Clicker (first SwiftUI app)
 
 ## Session 6 — Dec 20, 2026
 Chapter: Types
-- Types: They're blueprints that define properties and methods. From these blueprints, instances are created, which represent actual values of their respective types.
+- Types: They're blueprints that define properties and methods. From these blueprints, instances are created, which represent actual values of their respective types
+
+## Session 7 — Dec 21, 2026
+Chapters: Initialization, Parameters
+- Initialization: It's the process of creating and preparing an actual instance of a type that I can use or control
+- Parameters: It's an input that allows the same function to work with different values
