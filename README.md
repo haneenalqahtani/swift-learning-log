@@ -31,3 +31,5 @@ Chapter: Types
 Chapters: Initialization, Parameters
 - Initialization: It's the process of creating and preparing an actual instance of a type that I can use or control
 - Parameter: It's an input that allows the same function to work with different values
+
+✅ Get Started with Code — completed
